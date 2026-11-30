@@ -37,7 +37,3 @@ font-family: Garamond;
 .tab .tablinks:hover { 
   background-color: #ddd; 
 }
-
-.tab .tablinks.active { 
-  background-color: #E00122; 
-}
