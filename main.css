@@ -19,7 +19,7 @@ font-family: Garamond;
   border: 1px solid #ccc; 
   background-color: #E00122;
 
-.tab button { 
+.tab .tablinks { 
   background-color: inherit;  
   border: none;
   outline: none; 
@@ -29,17 +29,10 @@ font-family: Garamond;
   font-size: 20px; 
 }
 
-.tab button:hover { 
+.tab .tablinks:hover { 
   background-color: #ddd; 
 }
 
-.tab button.active { 
+.tab .tablinks.active { 
   background-color: #E00122; 
-}
-
-.tabcontent { 
-  display: none; 
-  padding: 6px 12px; 
-  border: 1px solid #ccc; 
-  border-top: none; 
 }
