@@ -14,11 +14,6 @@ text-align: center;
 font-family: Garamond;
 }
 
-img { 
-  width: 300px; 
-  height: 400px; 
-}
-
 .tab {
   display: flex;
   overflow: hidden;
