@@ -7,47 +7,15 @@
 </head>
   <body>
     <div class ="tab">
-      <button class="tablinks" onclick="openTab(event, 'Home')">Home</button>
-      <button class="tablinks" onclick="openTab(event, 'About Me')">About Me</button>
-      <button class="tablinks" onclick="openTab(event, 'Personal Brand')">Personal Brand</button>
-      <button class="tablinks" onclick="openTab(event, 'Resume')">Resume</button>
-      <button class="tablinks" onclick="openTab(event, 'Contact')">Contact</button>
-    </div>
-
-    <div id="Home" class="tabcontent">
-    </div>
-
-    <div id="About Me" class="tabcontent">
-    </div>
-
-    <div id= "Personal Brand" class="tabcontent">
-    </div>
-
-    <div id="Resume" class="tabcontent"> 
-    </div>
-
-    <div id="Contact" class="tabcontent">
+     <a href="index.html" class="tablinks">Home</a>
+      <a href="aboutme.html" class="tablinks">About Me</a>
+      <a href="personalbrand.html" class="tablinks">Personal Brand</a>
+      <a href="resume.html" class="tablinks">Resume</a>
+      <a href="contact.html" class="tablinks">Contact</a>
     </div>
     <h1> Home </h1>
     <p> Tyler Humfleet </p>
     <p> Cybersecurity Student </p>
     <p> I am currently a cybersecurity student at the University at Cincinnati. Welcome to my ePortfolio website!  </p>
-    <script>   
-      function openTab(evt, tabName) { 
-        var i, tabcontent, tablinks; 
-        tabcontent = document.getElementsByClassName("tabcontent");
-          for (i = 0; i <
-               tabcontent.length; i++) {
-            tabcontent[i].style.display = "none"; 
-          }
-        tablinks = document.getElementsByClassName("tablinks");
-          for (i = 0; i < tablinks.length; i++) {
-            tablinks[i].className.replace("active", "");
-          }
-        document.getElementById(tabName).style.diplay = "block"; 
-        evt.currentTarget.className += "active";
-      }
-    
-    </script>
   </body>
 </html>
