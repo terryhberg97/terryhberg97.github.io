@@ -14,6 +14,11 @@ text-align: center;
 font-family: Garamond;
 }
 
+.tab {
+  overflow: hidden;
+  border: 1px solid #ccc; 
+  background-color: #E00122;
+
 .tab button { 
   background-color: inherit;  
   border: none;
