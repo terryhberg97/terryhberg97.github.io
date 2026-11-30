@@ -19,7 +19,7 @@ font-family: Garamond;
   overflow: hidden;
   border: 1px solid #ccc; 
   justify-content: center;
-  align-items: center; 
+  text-align: center; 
 }
 
 .tab .tablinks { 
