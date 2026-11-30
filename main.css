@@ -20,6 +20,7 @@ font-family: Garamond;
   border: 1px solid #ccc; 
   background-color: #E00122;
   justify-content: center;
+  align-items: center; 
 }
 
 .tab .tablinks { 
