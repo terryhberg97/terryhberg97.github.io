@@ -17,17 +17,19 @@ font-family: Garamond;
 .tab {
   display: flex;
   overflow: hidden;
-  display-content: center; 
+  justify-content: center; 
+  border: none;
 }
 
 .tab .tablinks { 
   background-color: inherit;  
+  border: none; 
   outline: none; 
   cursor: none; 
   padding: 14px 16px; 
   transition: 0.3s;
   font-size: 20px; 
-  color: #E00122
+  color: #E00122;
 }
 
 .tab .tablinks:hover { 
