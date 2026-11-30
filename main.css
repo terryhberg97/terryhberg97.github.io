@@ -17,9 +17,7 @@ font-family: Garamond;
 .tab {
   display: flex;
   overflow: hidden;
-  border: 1px solid #ccc; 
-  justify-content: center;
-  margin-left: 100px;  
+  justify-content: center; 
 }
 
 .tab .tablinks { 
