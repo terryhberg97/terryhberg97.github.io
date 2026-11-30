@@ -18,6 +18,7 @@ font-family: Garamond;
   overflow: hidden;
   border: 1px solid #ccc; 
   background-color: #E00122;
+  justify-content: center;
 }
 
 .tab .tablinks { 
