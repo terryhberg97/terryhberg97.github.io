@@ -30,6 +30,7 @@ font-family: Garamond;
   transition: 0.3s;
   font-size: 20px; 
   spacing: 100px; 
+  color: #E00122
 }
 
 .tab .tablinks:hover { 
