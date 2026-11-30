@@ -15,6 +15,7 @@ font-family: Garamond;
 }
 
 .tab {
+  display: flex;
   overflow: hidden;
   border: 1px solid #ccc; 
   background-color: #E00122;
@@ -22,6 +23,7 @@ font-family: Garamond;
 }
 
 .tab .tablinks { 
+  Display: block;
   background-color: inherit;  
   border: none;
   outline: none; 
