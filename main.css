@@ -23,7 +23,6 @@ font-family: Garamond;
 .tab .tablinks { 
   Display: block;
   background-color: inherit;  
-  border: none;
   outline: none; 
   cursor: none; 
   padding: 14px 16px; 
