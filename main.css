@@ -18,7 +18,12 @@ color: white;
 text-align: center;
 font-family: Garamond;
 }
-  
+
+p1 { 
+  color: white; 
+  text-align: center; 
+  font-family: Garamond; 
+}
 
 .tab {
   display: flex;
