@@ -18,14 +18,6 @@ color: white;
 text-align: center;
 font-family: Garamond;
 }
-
-img { 
-  object-fit: contain;  
-  width: 100%; 
-  height: 400px; 
-  display: block; 
-  
-}
   
 
 .tab {
