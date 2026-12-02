@@ -1,5 +1,8 @@
 body { 
 background-color: #2B2A2A; 
+}
+
+header { 
 background-image: url('professionalpictureresized.png');
 background-repeat: no-repeat;
 background-position: top-center; 
