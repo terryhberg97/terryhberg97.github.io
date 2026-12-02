@@ -6,6 +6,8 @@ head {
 background-image: url('professionalpictureresized.png');
 background-repeat: no-repeat;
 background-position: top-center; 
+height: 250px; 
+width: 100%;
 }
 
 h1 { 
